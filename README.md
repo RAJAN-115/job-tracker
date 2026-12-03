@@ -2,6 +2,22 @@
 
 A full-stack job application tracking system built with the MERN stack (MongoDB, Express.js, React, Node.js) that helps you manage and track your job search process efficiently.
 
+## Project at a glance
+
+**[Live application](https://job-tracker-dusky.vercel.app) · [Developer profile](https://github.com/RAJAN-115) · [AI agent instructions](AGENTS.md)**
+
+A job-search workflow with React UI, Express REST endpoints and MongoDB persistence. The frontend and backend are separate packages; the backend manifest declares Express 5.1 and Mongoose 8, while the frontend declares React 18, Vite 5 and Material UI 5.
+
+```mermaid
+flowchart LR
+    UI[React / MUI frontend] -->|HTTP / JSON| API[Express API]
+    API -->|Mongoose| DB[(MongoDB)]
+```
+
+**Review priorities:** input validation, authorization before exposing personal records, error states, API integration tests and dependency maintenance. These are priorities, not claims of completed security controls.
+
+**Verification:** run `npm ci` separately in frontend and backend, then frontend `npm run lint` and `npm run build`. The frontend lockfile and manifest show different dependency declarations, so reconcile them in a tested change if installation fails. Use a disposable database for backend CRUD smoke tests. Current build/test results are unverified. [Dependabot](.github/dependabot.yml) is configured to propose weekly updates.
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
 ![React](https://img.shields.io/badge/React-18.2.0-blue)
 ![Node.js](https://img.shields.io/badge/Node.js-16+-green)
